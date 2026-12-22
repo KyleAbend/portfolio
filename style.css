@@ -1,0 +1,251 @@
+:root {
+  --bg: #414141;
+  --surface: #313131;
+  --surface-alt: #313131;
+  --text: #ffffff;
+  --muted: #ffffff;
+  --border: #313131;
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgb(105, 105, 105);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  font-family: inherit;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+}
+
+.site-nav .btn-pdf {
+  padding: 7px 14px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+.site-nav .btn-pdf:hover {
+  background: var(--accent-hover);
+  color: #ffffff;
+}
+
+.portfolio-section {
+  padding-top: 48px;
+  scroll-margin-top: 90px;
+}
+
+.section-header {
+  border-bottom: 2px solid var(--text);
+  padding-bottom: 10px;
+  margin-bottom: 24px;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.section-lead {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.project-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.project-block h3 {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+}
+
+.split-row {
+  display: grid;
+  grid-template-columns: minmax(260px, 40%) 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.two-col-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.three-col-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.spaced-top {
+  margin-top: 22px;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  display: block;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.notes-box {
+  margin-top: 16px;
+  padding: 16px 18px;
+  background: var(--surface-alt);
+  border-radius: 8px;
+}
+
+.notes-box h4 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.notes-box p:last-child {
+  margin-bottom: 0;
+}
+
+.detail-list {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.detail-list li {
+  margin-bottom: 6px;
+}
+
+.table-wrap {
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--surface-alt);
+  font-weight: 600;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+.site-footer {
+  margin-top: 32px;
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 780px) {
+  .split-row,
+  .two-col-grid,
+  .three-col-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about-card {
+  margin-top: 36px;
+}
+
+.split-row.reverse {
+  grid-template-columns: 1fr minmax(180px, 26%);
+}

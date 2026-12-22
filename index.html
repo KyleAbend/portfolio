@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mechanical Design Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Kyle Abend's Portfolio Website</h1>
+        <p class="subtitle">kyle.abend.robots@gmail.com | <a
+            href="https://www.linkedin.com/in/kyle-abend-750980278/">Linkedin</a></p>
+      </div>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#experience">Work Experience</a>
+        <a href="#personal">Personal Projects</a>
+        <a href="#extracurricular">Extracurricular Projects</a>
+        <a href="Kyle_Abend_resume_dec_26.pdf" class="btn-pdf" download>Download Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ABOUT ME -->
+    <article class="project-block about-card">
+      <h3>Hello, I'm Kyle Abend</h3>
+      <div class="text-col">
+        <p>
+          I'm a Mechanical Engineering Student with a passion for robotics and mechanical design.
+          I have experience bringing products to market, integrating robotic systems, teaching CAD, and working with
+          diverse teams.
+          I enjoy finding clever solutions with limited manufacturing resources.<br><br>
+          I'm interested in:<br>
+          &bull; Humanoid Robots<br>
+          &bull; Gearbox / Reducer Design<br>
+          &bull; 3D Printing<br>
+          &bull; Parametric Modeling<br>
+          &bull; Whatever math class I am currently taking<br>
+        </p>
+      </div>
+    </article>
+
+    <!-- SECTION 1: PROFESSIONAL DESIGN EXPERIENCE -->
+    <section id="experience" class="portfolio-section">
+      <div class="section-header">
+        <h2>1. Professional Design Experience at Trossen Robotics</h2>
+      </div>
+
+      <!-- WidowX AI -->
+      <article class="project-block">
+        <h3>WidowX AI</h3>
+        <div class="split-row">
+          <figure class="media-col">
+            <img src="wxai_photo_stretched.png" alt="WidowX AI 6-DoF Robotic Arm" />
+            <figcaption>WidowX AI 6-DoF Robotic Arm.</figcaption>
+          </figure>
+          <div class="text-col">
+            <p>
+              At Trossen Robotics, my first large project ownership role was leading mechanical design and prototyping
+              for the WidowX AI 6-DoF robotic arm.
+              I designed and prototyped two generations prior to the final design, developed final CAD for all parts on
+              the robot, produced engineering drawings, and created
+              assembly documentation.
+              I designed parts for 3 and 5 axis CNC machining, 3D printing, and injection molding. I also assisted with
+              part sourcing and electrical integration.
+            </p>
+            <p>
+              The WidowX AI has seen adoption across robotics research and applied AI labs. Google DeepMind, Anthropic,
+              Physical Intelligence, Scale AI, and research labs at Stanford have used these arms.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WidowX PRO and WidowX Core -->
+      <article class="project-block">
+        <h3>WidowX PRO and WidowX Core</h3>
+        <div class="two-col-grid">
+          <figure>
+            <img src="wxpro_photo_stretched.png" alt="WidowX PRO manipulator configuration" />
+            <figcaption>WidowX PRO 6-DoF Robotic Arm.</figcaption>
+          </figure>
+          <figure>
+            <img src="wxcore_photo_stretched.png" alt="WidowX Core manipulator configuration" />
+            <figcaption>WidowX Core 6-DoF Robotic Arm.</figcaption>
+          </figure>
+        </div>
+        <div class="notes-box">
+          <p>
+            Developed as the successors to the WidowX AI, the WidowX Core and WidowX PRO incorporate targeted mechanical
+            and system-level upgrades to reduce manufacturing cost and complexity.
+            I developed a new wiring harness strategy, prioritizing serviceability and reducing downtime during repair.
+            I also redesigned the wrist and gripper to eliminate wiring prone to premature failure. The new gripper
+            design supports both compliant and traditional fingers.
+          </p>
+          <p>
+            The WidowX PRO and Core feature built in arm controllers and touchscreen displays, which provide diagnostic
+            information to users and allow for easy integration into robotic systems.
+          </p>
+        </div>
+      </article>
+
+      <!-- TRumi -->
+      <article class="project-block">
+        <h3>TRumi Data Collection Gripper</h3>
+        <div class="split-row">
+          <figure class="media-col">
+            <img src="trumi_photo.png" alt="TRumi photo" />
+            <figcaption>Two TRumi Data Collection Grippers.</figcaption>
+          </figure>
+          <div class="text-col">
+            <p>
+              At Trossen Robotics, I conducted rapid mechanical iteration on the TRumi Gripper.
+              In three weeks, I completed four generations of design, manufacturing, assembly, and testing.
+              TheTRumi Gripper improves the mechanical reliability of the UMI Gripper, while preserving identical camera
+              placement, fiducial markers, and finger kinematics so data remains directly compatable.<br><br>
+              The Trumi Gripper features a cam and roller mechanism for trigger / finger actuation, and constant force
+              springs provide consistent feel across the entire range of motion.
+              Optimized for rapid manufacturing, the TRumi mixes custom CNC parts with FDM 3D prints and inexpensive
+              hardware.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 2: PERSONAL PROJECTS -->
+    <section id="personal" class="portfolio-section">
+      <div class="section-header">
+        <h2>2. Personal Projects</h2>
+      </div>
+
+      <!-- Serval Quadruped -->
+      <article class="project-block">
+        <h3>Serval Quadruped</h3>
+        <div class="two-col-grid">
+          <figure>
+            <img src="serval_one_photo.png" alt="Serval v1.5 full-body assembly" />
+            <figcaption>Serval v1.5 Assembly.</figcaption>
+          </figure>
+          <figure>
+            <img src="serval_two_photo.png" alt="Serval v2 full-body assembly" />
+            <figcaption>Serval v2 Assembly.</figcaption>
+          </figure>
+        </div>
+        <div class="notes-box">
+          <p>
+            Inspired by Ben Katz's MIT Mini Cheetah, I have been developing a quadrupedal robot, named Serval after the
+            small wild cat.
+            This robot is intended to be simple to manufacture and assemble, and all metal components can be fabricated
+            at my school's metal shop.
+            Off the shelf actuators and components are used where possible to reduce part count and simplify sourcing.
+            A single billet part per leg is required, and all other metal parts are laser cut imperial sheet metal.
+            FDM 3d printed components are designed with minimal supports needed, and the robot requires only hand tools
+            for assembly.
+          </p>
+          <p>
+            Version 1 / 1.5 of the robot was designed to be as inexpensive as possible.
+            Following from the MIT Mini Cheetah, the knee joint is actuated by a timing belt, allowing for extension of
+            the knee in both directions.
+            Concerns over stabilty and ease of assembly led me to redesign the robot.
+            Version 2 features a wider stance and reinforced legs, while also increasing the timing belt thickness.
+            All joints now feature mechanical hardstops to prevent overextension and make calibration easier.
+            While finalizing the CAD, I have also begun work on the software to control this robot.
+          </p>
+        </div>
+
+        <div class="three-col-grid spaced-top">
+          <figure>
+            <img src="gen1_leg.png" alt="Upper leg cutaway v1" />
+            <figcaption>v1 Upper Leg Cutaway.</figcaption>
+          </figure>
+          <figure>
+            <img src="gen2_leg.png" alt="Upper leg cutaway v1.5" />
+            <figcaption>v1.5 Upper Leg Cutaway.</figcaption>
+          </figure>
+          <figure>
+            <img src="gen3_leg.png" alt="Upper leg cutaway v2" />
+            <figcaption>v2 Upper Leg Cutaway.</figcaption>
+          </figure>
+        </div>
+        <div class="notes-box">
+          <p>
+            v1 upper legs were designed to "emulate" design for injection molding, and had many features not fully
+            optimized for FDM 3D Printing.
+            They used 9mm width pitch 5mm pitch timing belts. Two set screws are used to tension the timing belt.
+            <br><br>
+            v1.5 upper legs were designed with 3d printng in mind, but switched to 9mm width 3mm pitch timing belt. They
+            still retain the set screw tensioning mechanism.
+            Concerns over plastic static creep, as well as leg stability and timing belt strength drove me to redesign
+            the leg once again.<br><br>
+            v2 upper legs are now constructed from two 1/8in aluminum plates, and the timing belt returned to a 5mm
+            pitch, but with a 15mm width this time.
+            The tensioning mechanism was changed, and now requires a 3D printed tensioning tool rather than set screws.
+            Overall the tensioning procedure will most likely take more time, but static creep is no longer a concern.
+            With wider timing belts I am hopeful the belt will not need frequent tensioning.
+          </p>
+        </div>
+      </article>
+
+      <!-- Differential Swerve Drive -->
+      <article class="project-block">
+        <h3>FRC-Spec Differential Swerve Drive</h3>
+        <div class="three-col-grid">
+          <figure>
+            <img src="DS-ASM.png" alt="Differential swerve assembly view 1" />
+            <figcaption>Differential Swerve Front View.</figcaption>
+          </figure>
+          <figure>
+            <img src="DS-ASM(1).png" alt="Differential swerve assembly view 2" />
+            <figcaption>Differential Swerve Rear View.</figcaption>
+          </figure>
+          <figure>
+            <img src="DS-ASM(2).png" alt="Differential swerve cross-sectional cutaway" />
+            <figcaption>Differential Swerve Section View.</figcaption>
+          </figure>
+        </div>
+        <div class="notes-box">
+          <p>
+            Though differential swerve is effectively banned in FRC, it holds a special place in my heart from my time
+            as a student in FRC.
+            This differential swerve drive was designed with FRC manufacturing resources in mind.
+            Rather than requiring internal ring gears or bevel gears to form the differential, off the shelf spur gears
+            are used.
+            This setup reduces the number of custom machined parts required, and keeps modifications to existing parts
+            to a minimum.
+            An off-axis absolute encoder with a 1:1 ratio is used to track wheel heading.
+          </p>
+        </div>
+
+        <div class="two-col-grid spaced-top">
+          <figure>
+            <img src="DS-MISC-001.png" alt="Differential swerve wheel isometric view" />
+            <figcaption>Wheel Isometric View.</figcaption>
+          </figure>
+          <figure>
+            <img src="DS-MISC-001(1).png" alt="Differential swerve wheel end view" />
+            <figcaption>Wheel Side View.</figcaption>
+          </figure>
+        </div>
+        <div class="notes-box">
+          <p>
+            The wheel for this differential swerve is designed with 3D printing of flexable materials in mind.
+            The weight of the robot crumples intertwined spokes, creating a large contact patch with the carpeted FRC
+            playing field.
+            Surface spikes ensure that the wheel digs into the carpet, increasing traction.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 3: EXTRACURRICULAR PROJECTS -->
+    <section id="extracurricular" class="portfolio-section">
+      <div class="section-header">
+        <h2>3. Extracurricular Projects</h2>
+      </div>
+
+      <article class="project-block">
+        <h3>2025-2026 Lunabotics Rover</h3>
+        <p>
+          At College of DuPage, our 2025-2026 Lunabotics rover, Franklin, won second place at the 2026 NASA Lunabotics
+          National Championship, and first place at the 2026 NASA SSERVI Lunabotics International Championship.
+        </p>
+        <div class="two-col-grid spaced-top">
+          <figure>
+            <img src="franklin_arena_cropped.jpg" alt="Franklin at Competition" />
+            <figcaption>Franklin in the Lunabotics arena.</figcaption>
+          </figure>
+          <figure>
+            <img src="franklin_handstand_cropped.jpg" alt="Franklin doing a handstand" />
+            <figcaption>Franklin's "handstand" pose at the International Championship.</figcaption>
+          </figure>
+        </div>
+
+        <p>
+          I contributed extensively to the early season conceptual design of the rover, and designed the final
+          excavation / deposition mechanism.
+          Many of the early season concept decisions I made are still present on the final rover, with the exception of
+          treads instead of wheels for the drivetrain.<br><br>
+
+          The earliest conceptual design for the rover occured around September 2025, our prototype robot was completed
+          in January 2026, and our final rover was completed in March 2026.
+        </p>
+
+        <div class="two-col-grid spaced-top">
+          <figure>
+            <img src="early_concept.png" alt="Concept CAD 1" />
+            <figcaption>Initial Concept CAD, September 2025.</figcaption>
+          </figure>
+          <figure>
+            <img src="concept_2.png" alt="Concept CAD 2" />
+            <figcaption>Further Concept CAD, November 2025.</figcaption>
+          </figure>
+          <figure>
+            <img src="franklin_prototype_cropped.jpg" alt="franklin initial prototype" />
+            <figcaption>Franklin prototype version.</figcaption>
+          </figure>
+          <figure>
+            <img src="franklin_final_cropped.jpg" alt="Lfirst day testing" />
+            <figcaption>Testing Franklin at an indoor volleyball court.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project-block">
+        <h3>2026-2027 Wheel CAD Exploration</h3>
+        <p>
+          From summer 2026 to the present, I have been exploring wheel design for Lunabotics rovers.
+        </p>
+        <div class="three-col-grid">
+          <figure>
+            <img src="log_wheel_1.png" alt="Log Wheel 1" />
+            <figcaption>Logarithmic hex-tiled wheel config 1.</figcaption>
+          </figure>
+          <figure>
+            <img src="log_wheel_2.png" alt="Log Wheel 2" />
+            <figcaption>Logarithmic hex-tiled wheel config 2.</figcaption>
+          </figure>
+          <figure>
+            <img src="log_wheel_side.png" alt="Log Wheel 2 Side View" />
+            <figcaption>Logarithmic hex-tiled wheel config 2 side view.</figcaption>
+          </figure>
+        </div>
+
+        <div class="split-row reverse spaced-top">
+          <div class="text-col">
+            <p>
+              I explored using logarithmic spirals to tile self-similar "hexagons" around a wheel specifically optimized
+              for FDM printing on a 256x256mm print bed.
+              The largest challenge with this wheel was determining the spiral parameters that would result in
+              self-similar tiles.
+              Note that each radial line of "hexagons" is staggered with respect to its neighbors. <br><br>
+              These wheels are fully parametric, with all major parameters being configurable.
+              Shown above are two configs for the wheel, and an example set of parameters is shown to the right.<br><br>
+              For this wheel, I wanted the CAD to be as efficient as possible.
+              Emphasis was placed on sketch and feature tree readability, and the number of unique features was
+              minimized.
+              In total, 38 features were used in this model.
+            </p>
+          </div>
+          <figure class="media-col">
+            <img src="parameters.png" alt="Example parametric wheel configuration table" />
+            <figcaption>Example parameters.</figcaption>
+          </figure>
+        </div>
+
+        <div class="two-col-grid">
+          <figure>
+            <img src="mesh2.png" alt="Mesh wheel 2" />
+            <figcaption>Kinked wire woven mesh wheel.</figcaption>
+          </figure>
+          <figure>
+            <img src="mesh1.png" alt="Mesh wheel 1" />
+            <figcaption>Helical wire woven mesh wheel.</figcaption>
+          </figure>
+        </div>
+
+        <p>
+          I also explored using woven wire meshes to construct wheels.
+          Though these wheels would be extremely lightweight, a benefit for Lunabotics, they are exceedingly difficult
+          to manufacture.
+          I explored using kinked and helical coiled wire in these designs.
+        </p>
+
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Kyle Abend Engineering Portfolio &bull; Built for GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+
+</html>
